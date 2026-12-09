@@ -27,7 +27,3 @@ Mounted on the inside of the door. Holds the microcontroller, motor driver and w
 - Open face, no lid in this version
 - STL: [Electronics Box - PLA.stl](Electronics%20Box%20-%20PLA.stl)
 
-## Printing
-
-PLA, 0.2 mm layers, 3–4 walls, 25 % infill, no supports.
-Print the cup flange-side down and the box back-side down.
